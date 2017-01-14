@@ -1,8 +1,9 @@
 The website code is not currently published on Github in full for various reasons.
 
-Mainly because it has been maintained _for the past ten years_, it's not in a state which I believe is conducive to good collaboration due to having lots of legacy code as well as modern code (ie. YUI 2 in the front end, vs Vue JS 2 recently).
-
 Opening up the code now means a lot of time investment for me upfront which I'd rather invest in improving the code base for publishing at a later point.
+
+Also because it has been maintained _for the past ten years_, it's not in a state which I believe is conducive to good collaboration due to having lots of legacy code as well as modern code (ie. YUI 2 in the front end, vs Vue JS 2 recently).
+
 
 ## Contributions
 
