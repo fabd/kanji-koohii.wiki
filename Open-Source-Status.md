@@ -7,7 +7,7 @@ Also because it has been maintained _for the past ten years_, it's not in a stat
 
 ## Contributions
 
-**Instead**, I may be able to accept contributions via components. For example if I author a Vue JS component I may upload it. Documentation also could be uploaded as a Markdown file and be community maintained. We'll see.
+**Instead**, I may be able to accept contributions via components. For example if I author a Vue JS component I may upload it. Documentation also could be uploaded as a Markdown file and be community maintained. I'll figure out some ways of allowing contributions like that as I get to grips with Github.
 
 ## History
 
