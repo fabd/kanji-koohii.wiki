@@ -1,25 +1,27 @@
-Browsers that support **EcmaScript 5** : it's what Babel transpiles to (from ES2015).
+## Browser Features
 
-IE10 minimum because of things like [transitions](http://caniuse.com/#feat=css-transitions), [Element.classList](http://caniuse.com/#feat=classlist), etc.
-
-# Browser Features
-
+### CSS
 **flex** [can be used](http://caniuse.com/#feat=flexbox) albeit known issues for Safari 10, IE11.
+
+### Javascript
+Browsers that support **EcmaScript 5** : it's what Babel transpiles to (from ES2015).
 
 ## Mobile
 
-The baseline for testing is 360px (as in "Iphone 6" in Chromium's device toolbar).
+The baseline for testing is **360px** (as in "Iphone 6" in Chromium's device toolbar).
 
 320px (iPhone 5) is tested and simple issues are fixed, but otherwise no significant time is invested as long as it's usable.
 
+Considerations: it is challenging enough to make a single entry point for both mobile and desktop.
 
-## Internet Exploder
 
-Less than 3% of the Kanji Koohii users are on Internet Explorer, see Audience below, **96.57%** of which are on IE11 !
+## Internet Explorer
 
-In theory, IE10 is supported. But based on audience stats, it can be dropped if any significant time needs to be invested for compatibility. particularly so because ...
+Less than 3% of the Kanji Koohii users are on Internet Explorer, see Audience below, **96.57% of which are on IE11** !
 
-... both IE8 and IE9 have _three times_ as much use compared to IE10 (~0.50% vs ~1.50%). Remember, those percents are from the 3% of all IE versions.
+IE10 minimum because of things like [transitions](http://caniuse.com/#feat=css-transitions), [Element.classList](http://caniuse.com/#feat=classlist), etc.
+
+Based on audience stats, IE10 _does not need to be supported at aLL_. Oddly enough IE8 and IE9 users together are _six times_ as much as the IE10 users! And we can't support IE8, IE9. IE10 users account for 0.012% of the audience, across all other browsers.
 
 
 ## Audience
