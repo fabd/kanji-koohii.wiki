@@ -1,5 +1,3 @@
-# Minimum Requirements
-
 Browsers that support **EcmaScript 5** : it's what Babel transpiles to (from ES2015).
 
 IE10 minimum because of things like [transitions](http://caniuse.com/#feat=css-transitions), [Element.classList](http://caniuse.com/#feat=classlist), etc.
