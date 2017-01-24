@@ -4,8 +4,7 @@ Focus on things I actually used. Things that *could* be useful added at the end.
 
 ## Accessibility
 
-- Lighthouse (cf. @magnonellie)
-  (need URL)
+- Lighthouse https://developers.google.com/web/tools/lighthouse/
 
 ## Mobile User Experience
 
