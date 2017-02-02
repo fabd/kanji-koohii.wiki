@@ -2,6 +2,15 @@ The website code is not currently published on Github in full for various reason
 
 Because it has been maintained _for the past ten years_, it's not in a state which I believe is conducive to good collaboration due to having lots of legacy code and dependencies.
 
+## Todos
+
+- [ ] Contributing guide (Development Setup, Project Structure, Pull Request Guidelines)
+- [ ] [Refactoring Roadmap](https://github.com/fabd/kanji-koohii/issues/54)
+- [ ] LICENSE (likely, CC-BY-NC-SA)
+- [ ] Organize repo
+  - [ ] Move sensitive information such as passwords salt to a .gitignore'd file (or even move it outside of the root dir. to be extra safe)
+
+
 ## Open Source Milestone
 
 I still intend to open the code eventually, when I am confortable handling contributions.
