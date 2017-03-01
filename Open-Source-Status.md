@@ -12,7 +12,7 @@ Steps to phase out the old YUI 2 based Javascript & DOM Manipulation, in favor o
 * cleaning up a lot of old CSS that is obsolete (the way I write CSS the rules tend to be grouped in a component mindset even when there is no php/Javascript component behind it, so it's not too difficut to phase out large blocks of CSS)
 * creating a custom build of Bootstrap (we DONT want to use all of Bootstrap, most of it is simple enough that the styles can be packaged with a Vue component, aiming for minimum dependencies)
 
-Recent updates that came with the mobile/responsive update Jan 26th 2017:
+Recent updates that came with the mobile/responsive update Jan 26th 2017 ([blog post](http://kanji.koohii.com/news/id/291)):
 
 * implemented a webpack 2 build with Babel transpiling
 * using ES2015 (not possible in old code, which uses YUI 2 and is compiled separately)
