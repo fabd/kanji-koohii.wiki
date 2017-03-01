@@ -1,37 +1,23 @@
-The website code is not currently published on Github in full for various reasons.
-
-Because it has been maintained _for the past ten years_, it's not in a state which I believe is conducive to good collaboration due to having lots of legacy code and dependencies.
-
 ## Todos
 
-- [ ] Contributing guide (Development Setup, Project Structure, Pull Request Guidelines)
-- [ ] [Refactoring Roadmap](https://github.com/fabd/kanji-koohii/issues/54)
-- [ ] LICENSE (likely, CC-BY-NC-SA)
-- [ ] Organize repo
-  - [ ] Move sensitive information such as passwords salt to a .gitignore'd file (or even move it outside of the root dir. to be extra safe)
+General roadmap
+- [Roadmap](https://github.com/fabd/kanji-koohii/issues/54)
 
+Steps to phase out the old YUI 2 based Javascript & DOM Manipulation, in favor of VueJS / ES6.
+- [Refactoring (client-side)](https://github.com/fabd/kanji-koohii/milestone/3)
 
-## Open Source Milestone
+## Overview of the refactoring goals and considerations
 
-I still intend to open the code eventually, when I am confortable handling contributions.
+* a lot of php templates need to move to the front end via VueJS components, in time this could enable to use a SPA approach in some sub sections of the site (the Study pages being the top candidate)
+* cleaning up a lot of old CSS that is obsolete (the way I write CSS the rules tend to be grouped in a component mindset even when there is no php/Javascript component behind it, so it's not too difficut to phase out large blocks of CSS)
+* creating a custom build of Bootstrap (we DONT want to use all of Bootstrap, most of it is simple enough that the styles can be packaged with a Vue component, aiming for minimum dependencies)
 
-To that effect, there is a [Open Source Milestone](https://github.com/fabd/kanji-koohii/milestone/3) which will collect important items towards that goal. Typically, refactoring that doubtless nobody is interested to do and MUST happen otherwise accepting contributions make the project unmaintainable.
+Recent updates that came with the mobile/responsive update Jan 26th 2017:
 
-Things that come to mind:
-
-* a lot of php templates need to move to the front end via VueJS components
-* cleaning up a lot of old CSS that is obsolete
-* creating a custom build of Bootstrap (otherwise people think they can use any classes in there, and then it becomes impossible to make the production build leaner)
-* ... probably moving to Bootstrap 4
-
-I also catch up a TON in late 2016, so I have only just started:
-
-* implementing a webpack 2 build with Babel transpiling
-* using ES2015 (still not possible in old code, which uses YUI 2)
-* start integrating some tools from npm modules
-* using VueJS 2 (starting with the mobile Side Nav component which is a custom VueJS instanced component)
-
-So I also have to ditch a lot of old YUI2 / oldschool Javascript to drop dependencies, so I can finally drop YUI 2 altogether. 
+* implemented a webpack 2 build with Babel transpiling
+* using ES2015 (not possible in old code, which uses YUI 2 and is compiled separately)
+* start using node modules
+* include VueJS 2 on all pages, start using Vue components (ie. mobile nav and the SRS bar chart)
 
 
 ## History
