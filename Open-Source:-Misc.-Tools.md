@@ -1,8 +1,8 @@
-### Terminal aliases
+### Terminal
 
 These are just suggestions for use in your terminal (should be relatively equivalent for Ubuntu / OS X).
 
-The general alias for symofny framework:
+The general `sf` alias for symfony cli (which I use mostly for clearing caches): 
 ```shell
 alias sf='php lib/vendor/symfony/data/bin/symfony'
 ```
