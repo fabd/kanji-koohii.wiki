@@ -1,7 +1,3 @@
-I'll save bookmarks here for resources useful in developing Kanji Koohii
-
-Focus on things I actually used. Things that *could* be useful added at the end.
-
 ## Accessibility
 
 - Lighthouse https://developers.google.com/web/tools/lighthouse/
@@ -15,10 +11,3 @@ Focus on things I actually used. Things that *could* be useful added at the end.
 
 - Page Speed Insights
   https://developers.google.com/speed/pagespeed/insights/
-
-
-# May be useful
-
-add links here
-
-...
