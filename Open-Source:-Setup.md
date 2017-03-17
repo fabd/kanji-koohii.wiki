@@ -15,13 +15,9 @@ Setup your LAMP environment and create a virtual host (nothing special here):
 </VirtualHost>
 ```
 
-Create the `.htaccess` file:
+Create config files:
 ```shell
 cp doc/setup/.htaccess web/
-```
-
-Create configuration files which are excluded from public repo:
-```shell
 cp apps/koohii/config/app.example.yml apps/koohii/config/app.yml
 cp apps/koohii/config/settings.example.yml apps/koohii/config/settings.yml
 cp apps/koohii/config/juicer.config.example.php apps/koohii/config/juicer.config.php
@@ -47,9 +43,9 @@ Download (legacy) dependencies (YUI2 will be phased out eventually, but for now 
     '/path/where/you/installed/yui_2.9.0/build' => 'build/yui2'
 ```
 
-Edit the remaining path names in `juicer.config.php` to point where you cloned the repo, for example (replace `/home/user/github/kanji-koohii`in the line below):
-```shell
-sed 's+KANJI-KOOHII-PATH+/home/user/github/kanji-koohii+' apps/koohii/config/juicer.config.example.php
+Edit the remaining path names in `juicer.config.php`. Replace `/home/user/github/kanji-koohii` with the full path where you cloned the repo. Be careful to keep the trailing folders. For example:
+```php
+  'FRONT'    => '/home/user/github/kanji-koohii/lib/front',
 ```
 
 Install node modules (webpack2, babel and vuejs):
