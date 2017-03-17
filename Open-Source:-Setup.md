@@ -49,7 +49,7 @@ Download (legacy) dependencies (YUI2 will be phased out eventually, but for now 
 
 Edit the remaining (7) path names in `juicer.config.php` to point where you cloned the repo, for example (replace `/home/user/github/kanji-koohii`in the line below):
 ```shell
-sed 's+<full-kanji-koohii-path>+/home/user/github/kanji-koohii+' apps/koohii/config/juicer.config.php
+sed 's+KANJI-KOOHII-PATH+/home/user/github/kanji-koohii+' apps/koohii/config/juicer.config.example.php
 ```
 
 Install node modules (webpack2, babel and vuejs):
