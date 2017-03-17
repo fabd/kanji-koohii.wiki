@@ -20,9 +20,10 @@ Create the `.htaccess` file:
 cp doc/setup/.htaccess web/
 ```
 
-Create the main configuration file:
+Create configuration files which are excluded from public repo:
 ```shell
 cp apps/koohii/config/app.example.yml apps/koohii/config/app.yml
+cp apps/koohii/config/settings.example.yml apps/koohii/config/settings.yml
 ```
 
 Edit the base url in `app.yml` to whatever ServerName you use in your virtual host, for example:
@@ -31,10 +32,7 @@ Edit the base url in `app.yml` to whatever ServerName you use in your virtual ho
   website_url:       'http://koohii.local'
 ```
 
-
-
-Install node modules:
-
+Install node modules (webpack2, babel and vuejs):
 ```shell
 npm install
 ```
