@@ -1,7 +1,7 @@
 
 ## First time setup
 
-Setup your LAMP environment and create a virtual host (here is mine, nothing special):
+Setup your LAMP environment and create a virtual host (nothing special here):
 
 ```apache
 <VirtualHost *:80>
