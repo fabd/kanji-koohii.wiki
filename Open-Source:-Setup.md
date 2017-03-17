@@ -33,23 +33,24 @@ Edit the base url in `app.yml` to whatever ServerName you use in your virtual ho
   website_url:       'http://koohii.local'
 ```
 
-Download dependencies and take note where they are extracted:
+Download (legacy) dependencies (YUI2 will be phased out eventually, but for now we need it):
 
-1. Download and unzip [YUI 2.9.0 from YUI 2 Archives](http://yui.github.io/yui2/). Save it outside Koohii repo.<br><br>If you want to keep everything in one place, create a subfolder with two underscores that will be gitignored, eg `lib/vendor/__downloads/yui_2_9_0`
+1. Download and unzip [YUI 2.9.0 from YUI 2 Archives](http://yui.github.io/yui2/) wherever you like. If you want to keep everything in one place, create a subfolder with two underscores (see `.gitignore`), eg `lib/vendor/__downloads/yui_2_9_0`
 
-2. Edit the `YUI2` path in `juicer.config.php` in **two** places. Use a fully qualified path:
+2. Edit the `YUI2` path in `juicer.config.php`. Edit the same *fully qualified* path in *two* places. **NOTICE** how the path points to the `/build` subfolder in the YUI 2 installation.
 
 ```php
     // in the 'YUI2' key (first line)
-    'YUI2'     => '/home/fab/dev/frameworks/yui_2.9.0/build',
+    'YUI2'     => '/path/where/you/installed/yui_2.9.0/build',
     
     // in the 'MAPPINGS' section (last line)
-    '/home/fab/dev/frameworks/yui_2.9.0/build' => 'build/yui2'
+    '/path/where/you/installed/yui_2.9.0/build' => 'build/yui2'
 ```
 
-
-
-
+Edit the remaining (7) path names in `juicer.config.php` to point where you cloned the repo, for example (replace `/home/user/github/kanji-koohii`in the line below):
+```shell
+sed 's+<full-kanji-koohii-path>+/home/user/github/kanji-koohii+' apps/koohii/config/juicer.config.php
+```
 
 Install node modules (webpack2, babel and vuejs):
 ```shell
