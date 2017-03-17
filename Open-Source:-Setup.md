@@ -1,7 +1,7 @@
 
 ## First time setup
 
-Setup your LAMP environement and create a virtual host (here is mine, nothing special):
+Setup your LAMP environment and create a virtual host (here is mine, nothing special):
 
 ```apache
 <VirtualHost *:80>
@@ -47,7 +47,7 @@ Download (legacy) dependencies (YUI2 will be phased out eventually, but for now 
     '/path/where/you/installed/yui_2.9.0/build' => 'build/yui2'
 ```
 
-Edit the remaining (7) path names in `juicer.config.php` to point where you cloned the repo, for example (replace `/home/user/github/kanji-koohii`in the line below):
+Edit the remaining path names in `juicer.config.php` to point where you cloned the repo, for example (replace `/home/user/github/kanji-koohii`in the line below):
 ```shell
 sed 's+KANJI-KOOHII-PATH+/home/user/github/kanji-koohii+' apps/koohii/config/juicer.config.example.php
 ```
