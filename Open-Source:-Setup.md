@@ -25,7 +25,7 @@ Create the main configuration file:
 cp apps/koohii/config/app.example.yml apps/koohii/config/app.yml
 ```
 
-Edit the base url in `app.yml` to whatever ServerName you use in Apache virtual host, for example:
+Edit the base url in `app.yml` to whatever ServerName you use in your virtual host, for example:
 ```yml
   # The full URL for the application
   website_url:       'http://koohii.local'
