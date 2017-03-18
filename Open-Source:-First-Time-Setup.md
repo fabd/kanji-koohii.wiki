@@ -1,4 +1,3 @@
-
 ## First time setup
 
 Setup your LAMP environment and create a virtual host (nothing special here):
@@ -58,22 +57,19 @@ Generate favicons:
 - See [batch/favicons/README.md](batch/favicons/README.md)
 
 
-## Development build
+## Tools
 
-```bash
-$ npm run dev
-```
+To make the setup easier I created an archive with tools used by the build system.
 
-## Production build
-
-What production build looks like:
-
-1. Build and minify legacy Javascript (YUI2)
+Download [koohii_tools.zip](http://....) and unzip from the root folder:
 ```shell
-batch/build
+$ unzip koohii_tools.zip
 ```
 
-2. Build VueJS components, transpile with Babel, minify
-```bash
-$ npm run build
-```
+Results:
+    batch/tools/closure/closure-compiler.jar
+    batch/tools/yuicompressor/yuicompressor-2.4.8.jar
+
+As you can see they are jar files which will work on Linux or OS X with the Java runtime installed.
+
+Continue to [Open Source: Build]()
