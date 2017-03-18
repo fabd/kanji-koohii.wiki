@@ -67,9 +67,8 @@ $ unzip koohii_tools.zip
 ```
 
 Results:
+
     batch/tools/closure/closure-compiler.jar
     batch/tools/yuicompressor/yuicompressor-2.4.8.jar
 
 As you can see they are jar files which will work on Linux or OS X with the Java runtime installed.
-
-Continue to [Open Source: Build]()
