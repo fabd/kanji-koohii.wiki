@@ -22,7 +22,7 @@ The **test** environment is useful for testing changes before going in productio
 
 It is also useful to keep an eye on performance as the Network tab in the browser dev tools will show the minified assets size, number of requests and such.
 
-If you want to know more about how environment affects css/js links in templates look at getVersionUrl() in /lib/core/coreWebResponse.php.
+If you want to know more about how environment affects css/js assets see documentation in `/batch/build`.
 
 Since **test** uses the minified files, and bypasses Juicer, we have to build before we can see results in the browser:
 
