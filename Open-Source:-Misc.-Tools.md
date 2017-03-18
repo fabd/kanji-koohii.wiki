@@ -1,8 +1,6 @@
 ### General aliases
 
-Suggestions for use in your OS X / Ubuntu terminal.
-
-The general `sf` alias for symfony cli (which I use mostly for clearing caches): 
+The general `sf` alias for symfony cli: 
 ```shell
 alias sf='php lib/vendor/symfony/data/bin/symfony'
 ```
@@ -14,7 +12,7 @@ alias webpack=./node_modules/.bin/webpack
 
 ### Grep
 
-I constantly use **grep** to find my way around code I wrote a while ago. I also constantly use it to figure out where a function, constant or CSS rule is used, to determine what can be phased out when refactoring. It helps to filter out all the build files as well as node_modules:
+Here is a suggested grep alias to filter out all the build files as well as node_modules:
 
 ```shell
 greptk() {
@@ -27,7 +25,7 @@ greptk() {
 
 
 ### Sublime Text Project Configuration
-Likewise for **Sublime Text** you may want to edit the project file to get better matches when navigating the repository:
+For **Sublime Text** you may want to edit the project file to get better matches when navigating the repository:
 
 ```json
 
@@ -61,8 +59,3 @@ Likewise for **Sublime Text** you may want to edit the project file to get bette
   }
 }
 ```
-
-### Searching & Replacing
-
-I love VIM and Sublime Text but **for wide search and replace operations** I prefer to use [regexxer](http://regexxer.sourceforge.net/). It provides solid visual feedback when doing dangerous operations. Of course it's a good idea also to make a new commit for such operations so the changes can be tracked. Regexxer is available in the Ubuntu Software Center.
-
