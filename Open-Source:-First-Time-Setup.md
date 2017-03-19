@@ -1,6 +1,8 @@
 ## First time setup
 
-Setup your LAMP environment and create a virtual host (nothing special here):
+### Pre-requisites
+
+Setup your **LAMP** environment (php/Apache/MySQL) and create a virtual host (nothing special here):
 
 ```apache
 <VirtualHost *:80>
@@ -13,6 +15,8 @@ Setup your LAMP environment and create a virtual host (nothing special here):
   </Directory>
 </VirtualHost>
 ```
+
+### Config files
 
 Create config files:
 ```shell
@@ -27,6 +31,8 @@ Edit the base url in `app.yml` to whatever ServerName you use in your virtual ho
   # The full URL for the application
   website_url:       'http://koohii.local'
 ```
+
+### Dependencies
 
 Download (legacy) dependencies (YUI2 will be phased out eventually, but for now we need it):
 
@@ -47,28 +53,37 @@ Edit the remaining path names in `juicer.config.php`. Replace `/home/user/github
   'FRONT'    => '/home/user/github/kanji-koohii/lib/front',
 ```
 
+### Node modules
+
 Install node modules (webpack2, babel and vuejs):
 ```shell
 npm install
 ```
 
-Generate favicons:
+You may want to install **jshint** globally. Version 2.9.3 as of writing:
+```shell
+sudo npm install jshint -g
+```
+
+### Generate favicons
 
 - See [batch/favicons/README.md](batch/favicons/README.md)
 
 
-## Tools
+### Build Tools
 
-To make the setup easier I created an archive with tools used by the build system.
+*You can do this later. These tools are used when building for "test" & "production" environments.*
+
+NOTE: these tools should be merged into npm but for now I don't want to risk messing up everything. I don't know if the tools behave differently in the npm version. For a quick install I created an archive with **yuicompressor** and **closure** jar files.
 
 Download [koohii_tools.zip](http://....) and unzip from the root folder:
 ```shell
 $ unzip koohii_tools.zip
 ```
 
-Results:
+Creates files:
 
-    batch/tools/closure/closure-compiler.jar
+    batch/tools/closure/closure-compiler.jar  (v20160911)
     batch/tools/yuicompressor/yuicompressor-2.4.8.jar
 
 As you can see they are jar files which will work on Linux or OS X with the Java runtime installed.
