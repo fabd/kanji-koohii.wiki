@@ -1,9 +1,9 @@
 
-## Project Configuration
+### Project Configuration
 
     /config/ProjectConfiguration.class.php
 
-## Application Configuration
+### Application Configuration
 
     apps/koohii/config/
     ... app.yml                       
@@ -23,3 +23,10 @@ The app configuration overrides Symfony's defaults:
     ... autoload.yml
     ... factories.yml
     ... settings.yml
+
+### Juicer
+
+Juicer is a custom build tool which packages css/js with provided assets (typically images) into the `web/build/' folder for production environment.
+
+    apps/koohii/config/juicer.config.php
+
