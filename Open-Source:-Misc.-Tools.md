@@ -17,7 +17,7 @@ Here is a suggested grep alias to filter out all the build files as well as node
 ```shell
 greptk() {
   grep $@ --color=auto -inr \
-          --include=*.{css,html,ini,js,php,psc,sql,tpl,vue,yml} \
+          --include=*.{css,html,ini,js,md,php,psc,sql,tpl,vue,yml} \
           --exclude=*{.min.js,.juiced.js,.min.css,.juiced.css} \
           --exclude-dir=node_modules . ;
 }
