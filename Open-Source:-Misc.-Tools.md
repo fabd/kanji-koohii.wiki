@@ -1,10 +1,5 @@
 ### General aliases
 
-The general `sf` alias for symfony cli: 
-```shell
-alias sf='php lib/vendor/symfony/data/bin/symfony'
-```
-
 You can alias binaries from node modules like so:
 ```shell
 alias webpack=./node_modules/.bin/webpack
