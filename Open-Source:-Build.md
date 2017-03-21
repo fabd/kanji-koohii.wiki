@@ -1,5 +1,22 @@
 A **dev** and **build** scripts are declared in `package.json`.
 
+## Symfony
+
+Create a symfony cli alias if not done yet:
+```shell
+alias sf='php lib/vendor/symfony/data/bin/symfony'
+```
+
+When you rename or add a new php class, clear the config:
+```bash
+$ sf cache:clear --type=config
+```
+
+You can also do a full cache clear, which includes all cached templates (cached component and partial views):
+```bash
+$ sf cache:clear
+```
+
 ## Development build
 
 Development build is the default environment, it is accessed via `index.php` or `index_dev.php`
