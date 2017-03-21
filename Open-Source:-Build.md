@@ -21,12 +21,9 @@ $ sf cache:clear
 
 Development build is the default environment, it is accessed via `index.php` or `index_dev.php`
 
-In development only the Vue bundle needs to be built. "Hot reload" for Vue files is not implemented in the webpack config.
+In development only the Vue bundle needs to be built. "Hot reload" for Vue files is not implemented in the webpack config. Custom tool **Juicer** takes care of "hot loading" packaged css/js in development via a mod_rewrite rule (see `batch/build` for more info).
 
-Most of the css/js files still uses the custom tool **Juicer**. Juicer already provides a form of "hot reload" as css/js assets are requested via a php script. For example if you edit a style in `widgets.juicy.css` and refresh the page it will update because it is included by `main.juicy.css`. The requested css/js files are piped through Juicer. Juicer follows the `=require` directives, concatenates all the referenced files, and then return the result straight to the browser.
-
-However for the `.vue` components and anything related to the vue-bundle file, it needs to be built before testing in the browser:
-
+In short: legacy code has "hot reload", new VueJS & ES6 code using webpack is not configured with hot reload and needs to be built before testing:
 ```bash
 $ npm run dev
 ```
