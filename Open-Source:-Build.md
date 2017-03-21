@@ -19,30 +19,23 @@ $ sf cache:clear
 
 ## Development build
 
-Development build is the default environment, it is accessed via `index.php` or `index_dev.php`
+Development build is the default environment accessed via `index.php` or `index_dev.php` (same).
 
-In development only the Vue bundle needs to be built. "Hot reload" for Vue files is not implemented in the webpack config. Custom tool **Juicer** takes care of "hot loading" packaged css/js in development via a mod_rewrite rule (see `batch/build` for more info).
+* **Legacy build** has "hot reload" through custom tool "Juicer" (see `batch/build` script for more info)
+* **New VueJS & ES6 build** is not configured with hot reload and needs to be built with webpack before testing:
+  ```bash
+  $ npm run dev
+  ```
 
-In short: legacy code has "hot reload", new VueJS & ES6 code using webpack is not configured with hot reload and needs to be built before testing:
-```bash
-$ npm run dev
-```
 
 ## Test build
 
-The test build is access via `index_test.php`
+The test environment is accessed via `index_test.php`.
 
-The **test** environment is useful for testing changes before going in production. It will bypass minified assets and reference build files, which could highlight some problems.
+The **test** build is similar to production. It bypasses Juicer and requests minified css/js assets. It's useful to see the performance via browser dev tools "Network" tab: size of minified assets, number of requests, etc.
 
-It is also useful to keep an eye on performance as the Network tab in the browser dev tools will show the minified assets size, number of requests and such.
-
-If you want to know more about how environment affects css/js assets see documentation in `/batch/build`.
-
-Since **test** uses the minified files, and bypasses Juicer, we have to build before we can see results in the browser:
-
+Since **test** bypasses Juicer, there is no "hot loading" and we have to build legacy assets + Vue assets:
 ```bash
 $ batch/build
 $ npm run build
 ```
-
-Note there are two steps: essentially "legacy" build, and the new webpack based build for VueJS frontend.
