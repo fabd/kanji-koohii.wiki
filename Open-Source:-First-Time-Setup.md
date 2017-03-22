@@ -71,6 +71,13 @@ You may want to install **jshint** globally. Version 2.9.3 as of writing:
 sudo npm install jshint -g
 ```
 
+Do a first build of Vue components + extracted css
+```shell
+npm run dev
+```
+
+Should produce files `vue-bundle.raw.js` and `app-vue.css` in `web/build/pack/`.
+
 ### Generate favicons
 
 - See [batch/favicons/README.md](batch/favicons/README.md)
