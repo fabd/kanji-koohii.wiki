@@ -54,7 +54,7 @@ Download (legacy) dependencies (YUI2 will be phased out eventually, but for now 
     '/path/where/you/installed/yui_2.9.0/build' => 'build/yui2'
 ```
 
-Edit the remaining path names in `juicer.config.php`. Replace `/home/user/github/kanji-koohii` with the full path where you cloned the repo. Be careful to keep the trailing folders. For example:
+**Edit the remaining path names** in `juicer.config.php`. Replace `/home/user/github/kanji-koohii` with the full path where you cloned the repo. Be careful to keep the trailing folders. For example:
 ```php
   'FRONT'    => '/home/user/github/kanji-koohii/lib/front',
 ```
