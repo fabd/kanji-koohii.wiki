@@ -68,3 +68,13 @@ sudo npm install jshint -g
 ### Generate favicons
 
 - See [batch/favicons/README.md](batch/favicons/README.md)
+
+### Build Tools
+
+**NOTE**: *You can skip this part until you want to create a "test" build which uses minified assets.*
+
+Download these tools which are referenced in `batch/build`:
+
+* **YUI Compressor** : download [yuicompressor-2.4.8.jar](https://github.com/yui/yuicompressor/releases) and save it to: `batch/tools/yuicompressor/yuicompressor-2.4.8.jar`
+
+* **Closure Compiler** : download [compiler-latest.zip](https://dl.google.com/closure-compiler/compiler-latest.zip) and move the jar file to `batch/tools/closure/closure-compiler.jar`
