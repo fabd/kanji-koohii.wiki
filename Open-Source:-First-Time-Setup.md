@@ -80,7 +80,7 @@ Should produce files `vue-bundle.raw.js` and `app-vue.css` in `web/build/pack/`.
 
 ### Generate favicons
 
-- See [batch/favicons/README.md](batch/favicons/README.md)
+Follow instructions in [batch/favicon/README.md](https://github.com/fabd/kanji-koohii/tree/master/batch/favicon) (you can do this later).
 
 ### Build Tools
 
