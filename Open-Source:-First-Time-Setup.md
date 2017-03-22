@@ -68,22 +68,3 @@ sudo npm install jshint -g
 ### Generate favicons
 
 - See [batch/favicons/README.md](batch/favicons/README.md)
-
-
-### Build Tools
-
-*You can do this later. These tools are used when building for "test" & "production" environments.*
-
-NOTE: these tools should be merged into npm but for now I don't want to risk messing up everything. I don't know if the tools behave differently in the npm version. For a quick install I created an archive with **yuicompressor** and **closure** jar files.
-
-Download [koohii_tools.zip](http://....) and unzip from the root folder:
-```shell
-$ unzip koohii_tools.zip
-```
-
-Creates files:
-
-    batch/tools/closure/closure-compiler.jar  (v20160911)
-    batch/tools/yuicompressor/yuicompressor-2.4.8.jar
-
-As you can see they are jar files which will work on Linux or OS X with the Java runtime installed.
