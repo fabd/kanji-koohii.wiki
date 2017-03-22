@@ -22,6 +22,9 @@ Init some directories:
 ```shell
 mkdir cache log
 chmod 777 cache log
+mkdir -p web/build
+chmod 777 web
+chmod 777 web/build
 ```
 
 Create config files:
