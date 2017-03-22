@@ -85,6 +85,14 @@ Should produce files `vue-bundle.raw.js` and `app-vue.css` in `web/build/pack/`.
 
 Follow instructions in [batch/favicon/README.md](https://github.com/fabd/kanji-koohii/tree/master/batch/favicon) (you can do this later).
 
+### Setup the database
+
+Follow instructions in [kanji-koohii-files](https://github.com/fabd/kanji-koohii-files).
+
+Then you should be able to run the site at:
+
+    <hostname>/index_dev.php
+
 ### Build Tools
 
 **NOTE**: *You can skip this part until you want to create a "test" build which uses minified assets.*
