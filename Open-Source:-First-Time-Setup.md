@@ -7,9 +7,9 @@ Setup your **LAMP** environment (php/Apache/MySQL) and create a virtual host (no
 ```apache
 <VirtualHost *:80>
   ServerName     koohii.local
-  DocumentRoot   /home/fab/Sites/public_html/koohii/web
+  DocumentRoot   /home/fab/Sites/github/kanji-koohii/web
   
-  <Directory "/home/fab/Sites/public_html/koohii/web">
+  <Directory "/home/fab/Sites/github/kanji-koohii/web">
     AllowOverride All
     Require all granted
   </Directory>
@@ -17,6 +17,12 @@ Setup your **LAMP** environment (php/Apache/MySQL) and create a virtual host (no
 ```
 
 ### Config files
+
+Init some directories:
+```shell
+mkdir cache
+chmod 777 cache
+```
 
 Create config files:
 ```shell
