@@ -91,3 +91,17 @@ Download these tools which are referenced in `batch/build`:
 * **YUI Compressor** : download [yuicompressor-2.4.8.jar](https://github.com/yui/yuicompressor/releases) and save it to: `batch/tools/yuicompressor/yuicompressor-2.4.8.jar`
 
 * **Closure Compiler** : download [compiler-latest.zip](https://dl.google.com/closure-compiler/compiler-latest.zip) and move the jar file to `batch/tools/closure/closure-compiler.jar`
+
+
+## Troubleshooting
+
+Depending how your LAMP is setup, also look into this file if you bump into silent errors:
+```
+less /var/log/apache2/error.log
+```
+
+Another place to look into when `.juicy.css|js` files don't load properly, is to **view source** in browser and  click the css/js files, and look at the end. When Juicer fails the error message would be displayed there, eg.
+
+    Error HTTP 500: ***EXCEPTION*** Could not create folder /home/.../web/build/yui2
+
+This shouldn't happen if `web/build/` are both 777. If not 777, then create the folders so Juicer doesn't have to create them.
