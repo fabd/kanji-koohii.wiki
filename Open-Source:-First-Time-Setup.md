@@ -20,7 +20,7 @@ Setup your **LAMP** environment (php/Apache/MySQL) and create a virtual host (no
 
 Create config files:
 ```shell
-cp doc/setup/.htaccess web/
+cp doc/setup/dot_htaccess web/.htaccess
 cp apps/koohii/config/app.example.yml apps/koohii/config/app.yml
 cp apps/koohii/config/settings.example.yml apps/koohii/config/settings.yml
 cp apps/koohii/config/juicer.config.example.php apps/koohii/config/juicer.config.php
