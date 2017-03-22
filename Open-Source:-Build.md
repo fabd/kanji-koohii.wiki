@@ -1,6 +1,6 @@
 A **dev** and **build** scripts are declared in `package.json`.
 
-## Symfony
+## Symfony Basics
 
 Create a symfony cli alias if not done yet:
 ```shell
@@ -12,7 +12,7 @@ When you rename or add a new php class, clear the config:
 $ sf cache:clear --type=config
 ```
 
-You can also do a full cache clear, which includes all cached templates (cached component and partial views):
+A full cache clear will also clear all the component/partial view templates:
 ```bash
 $ sf cache:clear
 ```
