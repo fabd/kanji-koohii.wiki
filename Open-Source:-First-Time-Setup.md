@@ -20,8 +20,8 @@ Setup your **LAMP** environment (php/Apache/MySQL) and create a virtual host (no
 
 Init some directories:
 ```shell
-mkdir cache
-chmod 777 cache
+mkdir cache log
+chmod 777 cache log
 ```
 
 Create config files:
