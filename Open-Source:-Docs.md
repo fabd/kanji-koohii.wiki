@@ -23,8 +23,8 @@ Plan is to create a quick reference with *docute* or similar. I do have a refere
 
 ## Database Structure & SQL Queries
 
-The admin account has a log of SQL queries at the bottom of the page (or you'll want to change [this check](https://github.com/fabd/kanji-koohii/blob/master/lib/core/coreDatabase.php#L67) in coreDatabase.php). A log of SQL queries will be shown at bottom of page.
+Sign in the "admin" account to see a log of SQL queries at the bottom of the page (or you'll want to change [this check](https://github.com/fabd/kanji-koohii/blob/master/lib/core/coreDatabase.php#L67) in coreDatabase.php).
 
 Copy/paste those queries on MySQL Workbench or the mysql CLI and experiment with it.
 
-You can also use `EXPLAIN <query>` to see how indexes are used, also check that new queries don't use "temporary" (which can potentially be on disk).
+You can also use **EXPLAIN** with a query to see how indexes are used.
