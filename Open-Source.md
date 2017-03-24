@@ -1,7 +1,9 @@
-## Todos
+## Summary
 
-- [Roadmap](https://github.com/fabd/kanji-koohii/issues/54) (focuses on refactoring)
+* **HTTPS / SSL** : will be enabled on the live site soon (hopefully in April)
+* [Milestones](https://github.com/fabd/kanji-koohii/milestones) helps to keep track of issues in various categories
 - [Refactoring (client-side)](https://github.com/fabd/kanji-koohii/milestone/3) milestone focuses on improving the front-end side
+
 
 ## Roadmap: Refactoring & Performance
 
@@ -24,11 +26,9 @@ In the longer term this allows to **drop the YUI 2 dependency** and remove the Y
 
 ## Roadmap: Features
 
-* **HTTPS / SSL** : will be enabled on the live site soon (hopefully in April)
-* [Milestones](https://github.com/fabd/kanji-koohii/milestones) helps to keep track of issues in various categories
-* [Roadmap #54](https://github.com/fabd/kanji-koohii/issues/54) for general refactoring & architecture
+### Vocabulary
 
-**The next major area of development is to add vocabulary**. This would provide a transition from RTK to words and sentences, and continue to support learners with their textbooks and other material.
+The next major area of development is to add vocabulary. This would provide a transition from RTK to words and sentences, and continue to support learners with their textbooks and other material.
 
 * Let user "star" dictionary entries under each Study page
   (thus creating a link between a kanji card and vocab cards)
