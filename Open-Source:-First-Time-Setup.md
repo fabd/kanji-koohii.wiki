@@ -2,7 +2,9 @@
 
 ### Pre-requisites
 
-Setup your **LAMP** environment (php/Apache/MySQL) and create a virtual host (nothing special here):
+**NOTE** php 5 is required currently as the web host runs php5 (we can potentially upgrade but the code base has a few hiccups in php7).
+
+Setup your **LAMP** environment (php/Apache/MySQL), nothing special with the virtual host:
 
 ```apache
 <VirtualHost *:80>
