@@ -6,7 +6,6 @@
 
 Don't add a php closing tag `?>` at end of view templates.
 
-
 ### Prefer unique identifiers
 In general, always consider how unique enough a style rule, or a constant or a template variable name is. This is extremely helpful for refactoring. This website started 11 years ago. In order to keep things in a maintainable state, refactoring is very common. Using **unique identifiers** helps a lot to find your way around code with tools like grep, as well as do search and replace operations.
 
@@ -24,7 +23,7 @@ web/images/1.0
 
 ## Documentation
 
-There is no throrough phpdoc style documenation but it is always a good idea to at least document the `@return` values.
+There is no thorough phpdoc style documentation but it is always a good idea to at least document the `@return` values. 
 
 Try to maintain a super brief method signature doc at the top of the file for classes and database peers. See for example [ReviewsPeer](https://github.com/fabd/kanji-koohii/blob/master/lib/peer/ReviewsPeer.php). 
 
