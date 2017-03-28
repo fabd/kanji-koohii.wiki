@@ -12,6 +12,8 @@ In general, always consider how unique enough a style rule, or a constant or a t
 
 For identifiers that are referred in multiple files think about how a particular string is unique if you had to grep for it. This helps refactoring down the line.
 
+In **stylesheets** sometimes you'll find I use a `k_` or `k-` prefix. This creates more unique identifiers *but also* helps to avoid collision with style rules in frameworks like Bootstrap. Almost every generic id like "box" or "panel" is bound to collide with other rules, so prefix are useful.
+
 ### Folder structure
 Sometimes I create a new folder as a way of phasing out files when working on a major update. Eventually as the old folders empties out (files no longer being referenced after refactoring), it can be cut off. An example is the images folder. "3.0" is the responsive / mobile update with significant changes:
 ```
