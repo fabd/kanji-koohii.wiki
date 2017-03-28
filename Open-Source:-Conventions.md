@@ -22,3 +22,10 @@ web/images/1.0
 .../....../3.0
 ```
 
+## Documentation
+
+There is no throrough phpdoc style documenation but it is always a good idea to at least document the `@return` values.
+
+Try to maintain a super brief method signature doc at the top of the file for classes and database peers. See for example [ReviewsPeer](https://github.com/fabd/kanji-koohii/blob/master/lib/peer/ReviewsPeer.php). 
+
+This helps to get a quick overview of the functionality in the class. It works as a cheatsheet. It also helps to navigate the file: in VIM for example if you put cursor on a method name and press "*" it will search for that term, and often times jump to the method declaration.
