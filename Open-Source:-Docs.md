@@ -23,6 +23,8 @@ Plan is to create a quick reference with *docute* or similar. I do have a refere
 
 ## Database Structure & SQL Queries
 
+Schemas are in [data/schemas/](https://github.com/fabd/kanji-koohii/tree/master/data/schemas).
+
 Sign in the "admin" account to see a log of SQL queries at the bottom of the page (or you'll want to change [this check](https://github.com/fabd/kanji-koohii/blob/master/lib/core/coreDatabase.php#L67) in coreDatabase.php).
 
 Copy/paste those queries on MySQL Workbench or the mysql CLI and experiment with it.
