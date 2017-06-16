@@ -2,6 +2,12 @@
 
 Install [MAMP](https://www.mamp.info/en/). Start it and chose **php7** in the preferences.
 
+We will set up a virtual host so we access the development website as `http://koohii.local`
+
+* You could just use "localhost", but this allows to run more than one app.
+* The virtual host also let us store the github repo somewhere convenient.
+
+
 ### Add host name to /etc/hosts
 
 `$ sudo nano /etc/hosts`
@@ -23,7 +29,7 @@ Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf
 
 ### Edit virtual hosts
 
-Edit **/Applications/MAMP/conf/apache/extra/httpd-vhosts.conf**
+Edit **/Applications/MAMP/conf/apache/extra/httpd-vhosts.conf**. In this example I store the repo under ~/Sites/kanji-koohii :
 
 ```apache
 NameVirtualHost *:80
