@@ -1,6 +1,6 @@
 ## Setting up Kanji Koohii with MAMP on OS X
 
-Install MAMP. Start it and chose **php7** in the preferences.
+Install [MAMP](https://www.mamp.info/en/). Start it and chose **php7** in the preferences.
 
 ### Add host name to /etc/hosts
 
