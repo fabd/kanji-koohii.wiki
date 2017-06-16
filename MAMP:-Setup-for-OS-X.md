@@ -81,3 +81,6 @@ alias dbkanji='mysql -h localhost -u $MAMP_SQL_USR -p$MAMP_SQL_PWD -D koohii_db 
 Of course it's much easier to experiment queries and inspect the database in [MySQLWorkbench](https://dev.mysql.com/downloads/workbench/), once MAMP is started just use port 3306 and root:root login.
 
 
+### Next
+
+Continue with [first time setup](https://github.com/fabd/kanji-koohii/wiki/Open-Source:-First-Time-Setup) of the repository.
