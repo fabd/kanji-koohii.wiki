@@ -23,7 +23,7 @@ Include /Applications/MAMP/conf/apache/extra/httpd-vhosts.conf
 
 ### Edit virtual hosts
 
-Edit **/Applications/MAMP/conf/apache/httpd.conf**
+Edit **/Applications/MAMP/conf/apache/extra/httpd-vhosts.conf**
 
 ```apache
 NameVirtualHost *:80
