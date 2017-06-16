@@ -1,4 +1,4 @@
-## Setting up Kanji Koohii with MAPM on OS X
+## Setting up Kanji Koohii with MAMP on OS X
 
 Install MAMP. Start it and chose **php7** in the preferences.
 
