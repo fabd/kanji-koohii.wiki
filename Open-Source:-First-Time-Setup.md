@@ -2,19 +2,10 @@
 
 ### Pre-requisites
 
-Setup your **LAMP** environment (php**7.0+**/Apache/MySQL). Nothing special with the virtual host:
+Setup your **LAMP** environment (php**7.0+**/Apache/MySQL). You can use Docker or [MAMP](https://www.mamp.info/en/) for example. I [gave up](https://github.com/fabd/kanji-koohii/issues/107#issuecomment-307790463) creating a docker image. MAMP does more or less the same anyway by isolating Apache, Php and MYSQL from your host OS.
 
-```apache
-<VirtualHost *:80>
-  ServerName     koohii.local
-  DocumentRoot   /home/fab/Sites/github/kanji-koohii/web
-  
-  <Directory "/home/fab/Sites/github/kanji-koohii/web">
-    AllowOverride All
-    Require all granted
-  </Directory>
-</VirtualHost>
-```
+If using MAMP, I wrote [a quick setup](https://github.com/fabd/kanji-koohii/wiki/MAMP:-Setup-for-OS-X) with some useful bash aliases.
+
 
 ### Config files
 
