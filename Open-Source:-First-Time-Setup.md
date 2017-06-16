@@ -2,9 +2,11 @@
 
 ### Pre-requisites
 
-Setup your **LAMP** environment (php**7.0+**/Apache/MySQL). You can use Docker or [MAMP](https://www.mamp.info/en/) for example. I [gave up](https://github.com/fabd/kanji-koohii/issues/107#issuecomment-307790463) creating a docker image. MAMP does more or less the same anyway by isolating Apache, Php and MYSQL from your host OS.
+Setup your **LAMP** environment (php**7.0+**/Apache/MySQL).
 
-If using MAMP, I wrote [a quick setup](https://github.com/fabd/kanji-koohii/wiki/MAMP:-Setup-for-OS-X) with some useful bash aliases.
+Here is a [quick setup using MAMP on OS X](https://github.com/fabd/kanji-koohii/wiki/MAMP:-Setup-for-OS-X) with useful bash aliases.
+
+*You can use Docker if you are experienced with that. I [gave up](https://github.com/fabd/kanji-koohii/issues/107#issuecomment-307790463) creating a docker image. MAMP does more or less the same anyway by isolating Apache, Php and MYSQL from your host OS.*
 
 
 ### Config files
