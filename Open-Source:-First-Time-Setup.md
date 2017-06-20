@@ -2,9 +2,9 @@
 
 ### Pre-requisites
 
-Setup your **LAMP** environment (php**7.0+**/Apache/MySQL).
+Kanji Koohii requires php**7.0+** / Apache / MySQL.
 
-Here is a [quick setup using MAMP on OS X](https://github.com/fabd/kanji-koohii/wiki/MAMP:-Setup-for-OS-X) with useful bash aliases.
+[Quick setup using MAMP on OS X](https://github.com/fabd/kanji-koohii/wiki/MAMP:-Setup-for-OS-X) with useful bash aliases.
 
 *You can use Docker if you are experienced with that. I [gave up](https://github.com/fabd/kanji-koohii/issues/107#issuecomment-307790463) creating a docker image. MAMP does more or less the same anyway by isolating Apache, Php and MYSQL from your host OS.*
 
@@ -20,7 +20,7 @@ chmod 777 web
 chmod 777 web/build
 ```
 
-Create config files:
+Create config files (private files):
 ```shell
 cp doc/setup/dot_htaccess web/.htaccess
 cp apps/koohii/config/app.example.yml apps/koohii/config/app.yml
@@ -28,28 +28,11 @@ cp apps/koohii/config/settings.example.yml apps/koohii/config/settings.yml
 cp apps/koohii/config/juicer.config.example.php apps/koohii/config/juicer.config.php
 ```
 
-Edit the base url in `app.yml` to whatever ServerName you use in your virtual host, for example:
+Edit the base url in `apps/koohii/config/app.yml` to whatever ServerName you use in your virtual host, for example:
 ```yml
   # The full URL for the application
   website_url:       'http://koohii.local'
 ```
-
-### Dependencies
-
-Download (legacy) dependencies (YUI2 will be phased out eventually, but for now we need it):
-
-1. Download and unzip [YUI 2.9.0 from YUI 2 Archives](http://yui.github.io/yui2/) wherever you like. If you want to keep everything in one place, create a subfolder with two underscores (see `.gitignore`), eg `lib/vendor/__downloads/yui_2_9_0`
-
-2. Edit the `YUI2` path in `juicer.config.php`. Edit the same *fully qualified* path in *two* places. **NOTICE** how the path points to the `/build` subfolder in the YUI 2 installation.
-
-```php
-    // in the 'YUI2' key (first line)
-    'YUI2'     => '/path/where/you/installed/yui_2.9.0/build',
-    
-    // in the 'MAPPINGS' section (last line)
-    '/path/where/you/installed/yui_2.9.0/build' => 'build/yui2'
-```
-
 
 ### Node modules
 
