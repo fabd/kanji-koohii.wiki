@@ -6,8 +6,6 @@ Kanji Koohii requires php**7.0+** / Apache / MySQL.
 
 [Quick setup using MAMP on OS X](https://github.com/fabd/kanji-koohii/wiki/MAMP:-Setup-for-OS-X) with useful bash aliases.
 
-*You can use Docker if you are experienced with that. I [gave up](https://github.com/fabd/kanji-koohii/issues/107#issuecomment-307790463) creating a docker image. MAMP does more or less the same anyway by isolating Apache, Php and MYSQL from your host OS.*
-
 
 ### Config files
 
