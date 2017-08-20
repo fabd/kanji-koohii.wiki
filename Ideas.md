@@ -4,6 +4,14 @@ Ideas in the category of "someday / Maybe".
 
 Find out which kanji have the most succesful / failed reviews in the past N days. Display them on the dashboard.
 
+update table `collective_reviews` when user reaches Review Summary ?
+
+    ucs_id
+    pass_count
+    miss_count
+
+
+
 
 ## Vocab Shuffle Improvements
 
