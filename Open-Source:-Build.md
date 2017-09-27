@@ -1,14 +1,5 @@
 A **dev** and **build** scripts are declared in `package.json`.
 
-## Node build
-
-For whatever reason `npm run dev` broke, so the following aliases are used:
-
-```bash
-alias npmrundev='export NODE_ENV=development && webpack --hide-modules'
-alias npmrunbuild='export NODE_ENV=production && webpack --hide-modules'
-```
-
 ## Development build
 
 Development build is the default environment accessed via `index.php` or `index_dev.php` (same).
@@ -16,7 +7,7 @@ Development build is the default environment accessed via `index.php` or `index_
 * **Legacy build** has "hot reload" through custom tool "Juicer" (see `batch/build` script for more info)
 * **New VueJS & ES6 build** is not configured with hot reload and needs to be built with webpack before testing:
   ```bash
-  $ npmrundev
+  $ npm run dev
   ```
 
 
@@ -29,5 +20,5 @@ The **test** build is similar to production. It bypasses Juicer and requests min
 Since **test** bypasses Juicer, there is no "hot loading" and we have to build legacy assets + Vue assets:
 ```bash
 $ batch/build
-$ npmrunbuild
+$ npm run build
 ```
