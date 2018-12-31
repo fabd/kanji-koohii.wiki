@@ -4,8 +4,6 @@
 
 Kanji Koohii requires php**7.0+** / Apache / MySQL.
 
-[Quick setup using MAMP on OS X](https://github.com/fabd/kanji-koohii/wiki/MAMP:-Setup-for-OS-X) with useful bash aliases.
-
 
 ### Config files
 
@@ -76,12 +74,7 @@ Download these tools which are referenced in `batch/build`:
 
 ## Troubleshooting
 
-Depending how your LAMP is setup, also look into this file if you bump into silent errors:
-```
-less /var/log/apache2/error.log
-```
-
-Another place to look into when `.juicy.css|js` files don't load properly, is to **view source** in browser and  click the css/js files, and look at the end. When Juicer fails the error message would be displayed there, eg.
+When `.juicy.css|js` files don't load properly, **view source** in browser and  click the css/js files, and look at the end. When Juicer fails the error message would be displayed there, eg.
 
     Error HTTP 500: ***EXCEPTION*** Could not create folder /home/.../web/build/yui2
 
