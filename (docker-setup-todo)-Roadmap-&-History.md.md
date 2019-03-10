@@ -1,6 +1,5 @@
 ## Summary
 
-* **HTTPS / SSL** : will be enabled on the live site soon (hopefully in April)
 * [Milestones](https://github.com/fabd/kanji-koohii/milestones) helps to keep track of issues in various categories
 - [Refactoring (client-side)](https://github.com/fabd/kanji-koohii/milestone/3) milestone focuses on improving the front-end side
 
