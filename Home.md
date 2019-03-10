@@ -1,1 +1,1 @@
-Welcome to the kanji-koohii wiki!
+The main content is moving to the repository doc/ folder, with upcoming Docker setup.
