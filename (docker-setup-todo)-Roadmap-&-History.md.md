@@ -10,17 +10,11 @@
 
 The most impactful refactoring right now is to transition the old php templating to VueJS components.
 
-Without this, it's become really tedious to add features to the Study and Flashcard Review pages. With VueJs components it will be a lot easier to enhance these pages. It's much more conducive to contributions as well, since the old OO Javascript + DOM manipulation is way more complex than MVVM.
+Without this, it's become really tedious to add features to the Study and Flashcard Review pages. With VueJs components it will be a lot easier to enhance these pages.
 
-For performance reason I think this should apply to re-usable UX elements, and not used extensively as it would in a SPA. So the main layout of a page can stay on the backend side.
+In order to pave the way for small SPA-like portions (for example Study page), all VueJS components should be *instanced*. A small bit of Javascript creates an instance of the component. The component is *pre-compiled* as part of the webpack build. This is so we cna eventually use the "runtime" build instead of the "standalone", since all components are pre-compiled.
 
-In order to pave the way for small SPA-like portions (for example Study page), all VueJS components should be *instanced*. A small bit of Javascript creates an instance of the component. The component is *pre-compiled* as part of the webpack build.
-
-* This avoids "flash of unstyled content" on slow page load
-* Good for performance, for example the mobile nav is instanced only when the user taps the hamburger icon. When mobile user just goes back/forward, or desktop users navigate pages, the mobile nav is never recompiled on client side.
-* In theory, we can drop the "standalone" VueJS build and use the "runtime" build, since components are pre-compiled, this further reduce the page load
-
-In the longer term this allows to **drop the YUI 2 dependency** and remove the YUI bundle from all the pages.
+Someday / maybe, we should **drop the YUI 2 dependency** and remove the YUI bundle from all the pages. Whether it's worth refactoring this code, ... probably not.
 
 
 ## Roadmap: Features
@@ -33,7 +27,7 @@ The next major area of development is to add vocabulary. This would provide a tr
   (thus creating a link between a kanji card and vocab cards)
 * "starred" vocab is displayed as example words on corresponding kanji cards
   (note here that a user can pick the same word for different matching kanji)
-* "starred" vocab becoms vocab cards in a **separate vocab SRS**
+* "starred" vocab becomes vocab cards in a **separate vocab SRS**
 
 After some time, aggregating user data we can:
 
