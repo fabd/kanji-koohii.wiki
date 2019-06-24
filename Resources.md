@@ -1,5 +1,3 @@
-(+ add bunch of links i saved )
-
 ## Datafiles
 
 * CJK Decomposition Data<br>
