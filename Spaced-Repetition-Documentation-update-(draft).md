@@ -1,4 +1,3 @@
-
 ## Three different Study routines
 
 ### 1. The "classic" Koohii way
@@ -27,30 +26,35 @@ The main difference with method #1 is that you get a review for ALL the forgotte
 
 ### 3. The "Again" way (similar to Anki)
 
-FEATURE IMPLEMENTATION ( [issue #184](https://github.com/fabd/kanji-koohii/issues/184) )
+FEATURE IMPLEMENTATION ( issue #184 )
 
-    - add a new option in SRS Settings
+---
 
-      Learning mode toggle:
-        a) Use "classic" mode ("No" button, sends card to Restudy pile)
-        b) Use a learning stage for flashcards (replace "No" with "Again", resets card and allow to repeat the card in the same review session)
+- add a new option in SRS Settings
 
-    - show No or Again button during flashcard reviews based on new setting
+  Learning mode toggle:
 
-    - ( "learning stage" setting becomes new default for new accounts )
+  a) Use "classic" mode ("No" button, sends card to Restudy pile)
 
-    - add "Send to Restudy pile" in the flashcard's hamburger menu, so even with "learning stage" option, users can make use of the forgotten pile
+  b) Use a learning stage for flashcards (replace "No" with "Again")
 
-    - "Again" shortcut will be <kbd>A</kbd>
+- show No or Again button during flashcard reviews based on new setting
 
-    - ( "No" shortcut remains available, even if "Again" button is shown )
+- ( "learning stage" setting becomes new default for new accounts )
 
-    - when selecting "Again":
-      + it is counted as a failed review (similar to  "No")
-      + the card is reset to box "1+ Review" as a due card
-      + the card is moved to the back of the review pile, it will show up again after reviewing other cards
-      ... to help user notice again cards, a small colored tag is displayed at the bottom of the card with eg. "Again", this tells the user, this card appeared already in this review. At this stage the user may go take a small break if the review was short, to let some time pass, or review immediately, up to them.
-      + the card is due *immediately* (on the same day), this allows to review these cards later in the day, if the review was ended early
+- add "Send to Restudy pile" in the flashcard's hamburger menu, so even with "learning stage" option, users can make use of the forgotten pile
+
+- "Again" shortcut will be <kbd>A</kbd>
+
+- ( "No" shortcut remains available, even if "Again" button is shown )
+
+- when selecting "Again":
+  - it is counted as a failed review (similar to "No")
+  - the card is reset to box "1+ Review" as a due card
+  - the card is moved to the back of the review pile, it will show up again after reviewing other cards ... to help user notice again cards, a small colored tag is displayed at the bottom of the card with eg. "Again", this tells the user, this card appeared already in this review. At this stage the user may go take a small break if the review was short, to let some time pass, or review immediately, up to them.
+  - the card is due _immediately_ (on the same day), this allows to review these cards later in the day, if the review was ended early
+
+---
 
 In this mode, cards will NEVER go to a restudy (red) pile. This mode is more similar to Anki. When you have forgotten a card, answer "Again". The card is reset to box 1, and is immediately due for review. The card is also moved to the back of the review pile so _you can review it in the same review session_.\
 
